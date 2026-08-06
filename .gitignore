@@ -4,7 +4,6 @@
 .LSOverride
 
 # Editor
-.vscode/
 .idea/
 *.swp
 *.swo
@@ -25,8 +24,6 @@ build/
 .vercel
 
 # Environment + secrets
-.env
-.env.local
 .env.*.local
 
 # Generation pipeline artifacts (raw outputs before commit)
@@ -70,3 +67,4 @@ site/examples/lumen-0[2-4]/
 
 # scratch QC pages for the imagery kit (never shipped)
 site/imagery/_*.html
+config.bat
